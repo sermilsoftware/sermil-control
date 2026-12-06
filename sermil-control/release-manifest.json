@@ -1,51 +1,51 @@
 {
-  "catalog_expires_at": "2027-01-05T20:17:29Z",
-  "catalog_sequence": 5,
+  "catalog_expires_at": "2027-01-05T20:33:36Z",
+  "catalog_sequence": 6,
   "components": [
     {
-      "file": "SerMil-Control-core-0.99.51-windows-x86_64.zip",
+      "file": "SerMil-Control-core-0.99.52-windows-x86_64.zip",
       "id": "org.sermil.control.core",
-      "sha256": "75f824fe56f8eabc4e9770cdd7c2296b015e7ea5d712cf6141d4dca95088d951",
-      "size": 94734112,
-      "version": "0.99.51"
+      "sha256": "635f3fce6a5084e1f6e6bcfcc43599fd01be563247fc501b8d8d77335eed356f",
+      "size": 94734641,
+      "version": "0.99.52"
     },
     {
       "file": "SerMil-HomeAssistant-1.56.1.zip",
       "id": "homeassistant",
-      "sha256": "410b96f47a12ffd3581de95186aebb8332659e88193857485fb010a6a16b9fa1",
+      "sha256": "b7f31d012d508d603a272458da074312928cb412d2eb7abcaa97aafd56ac19a6",
       "size": 882192,
       "version": "1.56.1"
     },
     {
       "file": "SerMil-WirenBoard-1.30.39.zip",
       "id": "wirenboard",
-      "sha256": "92428d7dccd08915b25aaf76ca8881ca1831549213f4b5f99175d780c099b725",
+      "sha256": "28f7fc60df9a942a16f9abd839992750396b9e564ed106a94fbf297cf54b3c59",
       "size": 1691338,
       "version": "1.30.39"
     },
     {
       "file": "SerMil-WLED-1.2.0.zip",
       "id": "org.sermil.wled",
-      "sha256": "c8c4d9864618fd9a4d8fc65ce1fe3a4b9e3e355f00167141c1c7c642046efc1c",
+      "sha256": "30623ee44cac330d7dc7a125728e3e27b6c66cbc953e90ba68bf24e871d3baa8",
       "size": 12296,
       "version": "1.2.0"
     },
     {
       "file": "SerMil-Russound-1.2.0.zip",
       "id": "org.sermil.russound",
-      "sha256": "cd089c3246a11b22b1f7ce3854043eab7b56a7dfbf5c59221f0e4ab75fe3e7c4",
+      "sha256": "f30eadf950f9024dc7fa51db9090a1c92ea5e45c57f5954951db90e945a42fa3",
       "size": 18113,
       "version": "1.2.0"
     },
     {
       "file": "SerMil-Ecowitt-1.1.0.zip",
       "id": "org.sermil.ecowitt",
-      "sha256": "a8d2582fcf13ecc8f320d49f353e543c54fba1b8959d8f8d0870ee814cf9cd7b",
+      "sha256": "8a56fbeb3ab1e4193cf932c4d521fcfe632b997e806e44444f0df9895f2f5dad",
       "size": 41970,
       "version": "1.1.0"
     }
   ],
-  "core_version": "0.99.51",
+  "core_version": "0.99.52",
   "format": 1,
   "product": "org.sermil.control",
   "public_key_fingerprints": {
@@ -54,12 +54,12 @@
   },
   "publication_performed": false,
   "release_repository": "sermilsoftware/sermil-control",
-  "release_tag": "v0.99.51",
+  "release_tag": "v0.99.52",
   "secret_files_included": false,
   "portable": {
-    "file": "SerMil-Control-portable-0.99.51-windows-x86_64.zip",
-    "size": 94560990,
-    "sha256": "079ffe5f7bf79eec6d8c2bdf6a0c3a0415660e77405915a90096c4d7965bc75d",
+    "file": "SerMil-Control-portable-0.99.52-windows-x86_64.zip",
+    "size": 94561569,
+    "sha256": "76c0e343755950ddf86a8d4032c2e48f081951df1479a16b5054773993208c68",
     "modules_included": false,
     "personal_data_included": false
   }
