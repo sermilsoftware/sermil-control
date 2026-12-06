@@ -1,21 +1,46 @@
 # SerMil Control
 
-Готовая переносимая программа и модули скачиваются отдельно. Исходники SerMil и личные данные здесь не публикуются.
+SerMil Control — переносимая программа для Windows для управления системами автоматизации и подключённым оборудованием. Объединяет контроллеры и устройства в общем интерфейсе дома. Поддерживает управление мышью и с клавиатуры.
 
-[Скачать программу 0.99.51](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-Control-portable-0.99.51-windows-x86_64.zip) — чистая portable без модулей. Распакуйте целиком и запустите SerMil Control.exe.
+**Разработчик — Sermil.**
 
-Модули в программе: Модули → Менеджер модулей → Поиск модулей. Загрузить — отсутствующий модуль; Обновить — новая версия; Установлен — актуальная версия. Ручная установка: Установить пакет модуля. Обновление программы: Справка → Проверить обновления.
+## Возможности
+
+- Подключение нескольких контроллеров одного или разных типов.
+- Управление устройствами и каналами, просмотр состояний и показаний датчиков.
+- Организация дома: этажи, комнаты, поиск, переименование и скрытие устройств, составные устройства.
+- Горячие клавиши для управления и озвучивания показаний.
+- Создание, редактирование и удаление автоматизаций Home Assistant.
+- Настройки Wiren Board: интерфейсы, Serial-устройства, Zigbee, сценарии, диагностика, журналы и обновления.
+- Управление освещением WLED и аудиозонами Russound, чтение показаний и настройки метеостанций Ecowitt.
+- Профили пользователей с различными правами, защита паролем и темы оформления.
+- Отдельная установка и обновление модулей с проверкой цифровых подписей и целостности пакетов.
+- Встроенное руководство пользователя.
+
+Набор функций зависит от установленных модулей и возможностей оборудования.
+
+## Скачать и установить
+
+[Скачать программу 0.99.51](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-Control-portable-0.99.51-windows-x86_64.zip) — чистая portable без модулей. Распакуйте архив целиком в папку с правом записи и запустите `SerMil Control.exe`.
+
+Модули скачиваются отдельно: **Модули → Менеджер модулей → Поиск модулей**. Для отсутствующего модуля доступна кнопка «Загрузить», при наличии новой версии — «Обновить», для актуального — «Установлен». Ручная установка: «Установить пакет модуля». Обновление программы: **Справка → Проверить обновления**. Для переноса копируйте всю папку программы.
 
 ## Отдельные модули
 
-- [homeassistant 1.56.1](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-HomeAssistant-1.56.1.zip)
-- [wirenboard 1.30.39](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-WirenBoard-1.30.39.zip)
-- [org.sermil.wled 1.2.0](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-WLED-1.2.0.zip)
-- [org.sermil.russound 1.2.0](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-Russound-1.2.0.zip)
-- [org.sermil.ecowitt 1.1.0](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-Ecowitt-1.1.0.zip)
+- [Home Assistant 1.56.1](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-HomeAssistant-1.56.1.zip)
+- [Wiren Board 1.30.39](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-WirenBoard-1.30.39.zip)
+- [WLED 1.2.0](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-WLED-1.2.0.zip)
+- [Russound 1.2.0](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-Russound-1.2.0.zip)
+- [Ecowitt 1.1.0](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-Ecowitt-1.1.0.zip)
 
 [Все файлы выпуска](https://github.com/sermilsoftware/sermil-control/releases/tag/v0.99.51). Пакет core предназначен для встроенного обновления, portable — для первого запуска.
 
-Подписи пакетов и SHA-256 проверяются программой. Чистая portable содержит только открытые ключи. Ключи подписи обновлены. В прежней установке импортируйте catalog-public.json, packages-public.json, russound-public.json и ecowitt-public.json после сверки отпечатков из описания выпуска. Старые ключи сохраняйте.
+Исходники SerMil, личные данные и закрытые ключи здесь не публикуются.
 
-Каталог действителен до 2027-01-05T20:17:29Z UTC; затем требуется новый подписанный каталог.
+## Подписи и обновления
+
+Чистая portable содержит проверенные открытые ключи. Ключи подписи заменены с версии 0.99.51. В прежних установках импортируйте catalog-public.json, packages-public.json, russound-public.json и ecowitt-public.json после сверки отпечатков из описания выпуска. Старые ключи сохраняйте.
+
+Подписанный каталог действует до 2027-01-05T20:17:29Z UTC; затем требуется новый подписанный каталог.
+
+Программа распространяется «как есть» — без гарантии полной работоспособности на вашем компьютере. Буду рад полезным предложениям по развитию программы и словам благодарности. Спасибо!
