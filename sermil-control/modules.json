@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "modules": [
+    {
+      "file": "SerMil-HomeAssistant-1.56.1.zip",
+      "id": "homeassistant",
+      "sha256": "410b96f47a12ffd3581de95186aebb8332659e88193857485fb010a6a16b9fa1",
+      "size": 882192,
+      "version": "1.56.1",
+      "url": "https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-HomeAssistant-1.56.1.zip"
+    },
+    {
+      "file": "SerMil-WirenBoard-1.30.39.zip",
+      "id": "wirenboard",
+      "sha256": "92428d7dccd08915b25aaf76ca8881ca1831549213f4b5f99175d780c099b725",
+      "size": 1691338,
+      "version": "1.30.39",
+      "url": "https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-WirenBoard-1.30.39.zip"
+    },
+    {
+      "file": "SerMil-WLED-1.2.0.zip",
+      "id": "org.sermil.wled",
+      "sha256": "c8c4d9864618fd9a4d8fc65ce1fe3a4b9e3e355f00167141c1c7c642046efc1c",
+      "size": 12296,
+      "version": "1.2.0",
+      "url": "https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-WLED-1.2.0.zip"
+    },
+    {
+      "file": "SerMil-Russound-1.2.0.zip",
+      "id": "org.sermil.russound",
+      "sha256": "cd089c3246a11b22b1f7ce3854043eab7b56a7dfbf5c59221f0e4ab75fe3e7c4",
+      "size": 18113,
+      "version": "1.2.0",
+      "url": "https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-Russound-1.2.0.zip"
+    },
+    {
+      "file": "SerMil-Ecowitt-1.1.0.zip",
+      "id": "org.sermil.ecowitt",
+      "sha256": "a8d2582fcf13ecc8f320d49f353e543c54fba1b8959d8f8d0870ee814cf9cd7b",
+      "size": 41970,
+      "version": "1.1.0",
+      "url": "https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.51/SerMil-Ecowitt-1.1.0.zip"
+    }
+  ]
+}

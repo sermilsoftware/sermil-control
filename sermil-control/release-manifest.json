@@ -1,0 +1,66 @@
+{
+  "catalog_expires_at": "2027-01-05T20:17:29Z",
+  "catalog_sequence": 5,
+  "components": [
+    {
+      "file": "SerMil-Control-core-0.99.51-windows-x86_64.zip",
+      "id": "org.sermil.control.core",
+      "sha256": "75f824fe56f8eabc4e9770cdd7c2296b015e7ea5d712cf6141d4dca95088d951",
+      "size": 94734112,
+      "version": "0.99.51"
+    },
+    {
+      "file": "SerMil-HomeAssistant-1.56.1.zip",
+      "id": "homeassistant",
+      "sha256": "410b96f47a12ffd3581de95186aebb8332659e88193857485fb010a6a16b9fa1",
+      "size": 882192,
+      "version": "1.56.1"
+    },
+    {
+      "file": "SerMil-WirenBoard-1.30.39.zip",
+      "id": "wirenboard",
+      "sha256": "92428d7dccd08915b25aaf76ca8881ca1831549213f4b5f99175d780c099b725",
+      "size": 1691338,
+      "version": "1.30.39"
+    },
+    {
+      "file": "SerMil-WLED-1.2.0.zip",
+      "id": "org.sermil.wled",
+      "sha256": "c8c4d9864618fd9a4d8fc65ce1fe3a4b9e3e355f00167141c1c7c642046efc1c",
+      "size": 12296,
+      "version": "1.2.0"
+    },
+    {
+      "file": "SerMil-Russound-1.2.0.zip",
+      "id": "org.sermil.russound",
+      "sha256": "cd089c3246a11b22b1f7ce3854043eab7b56a7dfbf5c59221f0e4ab75fe3e7c4",
+      "size": 18113,
+      "version": "1.2.0"
+    },
+    {
+      "file": "SerMil-Ecowitt-1.1.0.zip",
+      "id": "org.sermil.ecowitt",
+      "sha256": "a8d2582fcf13ecc8f320d49f353e543c54fba1b8959d8f8d0870ee814cf9cd7b",
+      "size": 41970,
+      "version": "1.1.0"
+    }
+  ],
+  "core_version": "0.99.51",
+  "format": 1,
+  "product": "org.sermil.control",
+  "public_key_fingerprints": {
+    "catalog": "ef5dae4ef8ba8cd2bf02e9c7dac2bd58badfb53552cd7a4e5ad12235ee3d2572",
+    "packages": "ab6aa651e581972bc4f9363ca7c304aecf5d251a2aacdc6ccb25e2624325df07"
+  },
+  "publication_performed": false,
+  "release_repository": "sermilsoftware/sermil-control",
+  "release_tag": "v0.99.51",
+  "secret_files_included": false,
+  "portable": {
+    "file": "SerMil-Control-portable-0.99.51-windows-x86_64.zip",
+    "size": 94560990,
+    "sha256": "079ffe5f7bf79eec6d8c2bdf6a0c3a0415660e77405915a90096c4d7965bc75d",
+    "modules_included": false,
+    "personal_data_included": false
+  }
+}
