@@ -15,25 +15,25 @@ SerMil Control — переносимая программа для Windows дл
 - Управление освещением WLED и аудиозонами Russound, чтение показаний и настройки метеостанций Ecowitt.
 - Профили пользователей с различными правами, защита паролем и темы оформления.
 - Журнал событий и ошибок: ограничение размера, локальный просмотр в браузере и экспорт .log без логинов, паролей и значений полей.
-- Отдельная установка и обновление модулей с проверкой цифровых подписей и целостности пакетов.
+- Отдельная установка и обновление модулей с просмотром списка изменений, проверкой цифровых подписей и целостности пакетов.
 - Встроенное руководство пользователя.
 
 Набор функций зависит от установленных модулей и возможностей оборудования.
 
 ## Скачать и установить
 
-[Скачать программу 0.99.54](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.54/SerMil-Control-portable-0.99.54-windows-x86_64.zip) — чистая portable без модулей. Распакуйте архив целиком в папку с правом записи и запустите `SerMil Control.exe`.
+[Скачать программу 0.99.55](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.55/SerMil-Control-portable-0.99.55-windows-x86_64.zip) — чистая portable без модулей. Распакуйте архив целиком в папку с правом записи и запустите `SerMil Control.exe`.
 
 Модули скачиваются отдельно: **Модули → Менеджер модулей → Поиск модулей**. Для отсутствующего модуля доступна кнопка «Загрузить», при наличии новой версии — «Обновить», для актуального — «Установлен». Ручная установка: «Установить пакет модуля». Обновление программы: **Справка → Проверить обновления**. Для переноса копируйте всю папку программы.
 
 ## Отдельные модули
 
-- [Home Assistant 1.56.1](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.54/SerMil-HomeAssistant-1.56.1.zip)
-- [Wiren Board 1.30.40](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.54/SerMil-WirenBoard-1.30.40.zip)
-- [WLED 1.2.0](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.54/SerMil-WLED-1.2.0.zip)
-- [Russound 1.2.0](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.54/SerMil-Russound-1.2.0.zip)
-- [Ecowitt 1.1.0](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.54/SerMil-Ecowitt-1.1.0.zip)
+- [Home Assistant 1.56.1](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.55/SerMil-HomeAssistant-1.56.1.zip)
+- [Wiren Board 1.30.40](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.55/SerMil-WirenBoard-1.30.40.zip)
+- [WLED 1.2.0](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.55/SerMil-WLED-1.2.0.zip)
+- [Russound 1.2.0](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.55/SerMil-Russound-1.2.0.zip)
+- [Ecowitt 1.1.0](https://github.com/sermilsoftware/sermil-control/releases/download/v0.99.55/SerMil-Ecowitt-1.1.0.zip)
 
-[Все файлы выпуска](https://github.com/sermilsoftware/sermil-control/releases/tag/v0.99.54). Пакет core предназначен для встроенного обновления, portable — для первого запуска.
+[Все файлы выпуска](https://github.com/sermilsoftware/sermil-control/releases/tag/v0.99.55). Пакет core предназначен для встроенного обновления, portable — для первого запуска.
 
 Программа распространяется «как есть» — без гарантии полной работоспособности на вашем компьютере. Буду рад полезным предложениям по развитию программы и словам благодарности. Спасибо!
