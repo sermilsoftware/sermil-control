@@ -36,8 +36,6 @@ SerMil Control — переносимая программа для Windows дл
 
 [Все файлы выпуска](https://github.com/sermilsoftware/sermil-control/releases/tag/v0.99.54). Пакет core предназначен для встроенного обновления, portable — для первого запуска.
 
-Исходники SerMil, личные данные и закрытые ключи здесь не публикуются.
-
 ## Подписи и обновления
 
 Чистая portable содержит проверенные открытые ключи. Ключи подписи заменены с версии 0.99.51. В прежних установках импортируйте catalog-public.json, packages-public.json, russound-public.json и ecowitt-public.json после сверки отпечатков из описания выпуска. Старые ключи сохраняйте.
